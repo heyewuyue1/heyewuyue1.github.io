@@ -8,7 +8,6 @@ on:
     paths:
       - "index.html"
       - "assets/**"
-      - "CNAME"
       - ".nojekyll"
       - "robots.txt"
       - ".github/workflows/deploy.yml"
@@ -27,7 +26,7 @@ jobs:
       - name: Stage static files
         run: |
           mkdir -p _site
-          cp index.html CNAME .nojekyll robots.txt _site/
+          cp index.html .nojekyll robots.txt _site/
           cp -r assets _site/
 
       - name: Deploy to gh-pages

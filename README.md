@@ -1,6 +1,6 @@
 # Jiahao He — Academic Homepage
 
-Single-page static academic homepage hosted at [ink.hywy1.ccwu.cc](https://ink.hywy1.ccwu.cc).
+Single-page static academic homepage hosted at [heyewuyue1.github.io](https://heyewuyue1.github.io).
 
 ## Structure
 
@@ -8,7 +8,6 @@ Single-page static academic homepage hosted at [ink.hywy1.ccwu.cc](https://ink.h
 - `assets/css/style.css` — Minimal typography, responsive layout, light/dark mode, and print styles
 - `assets/js/main.js` — Theme toggle, BibTeX drawer, and nav scrollspy
 - `assets/img/` — Portrait photo and SVG favicon
-- `CNAME` — Custom domain configuration (`ink.hywy1.ccwu.cc`)
 
 ## Local Preview
 
