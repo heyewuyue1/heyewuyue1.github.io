@@ -1,16 +1,18 @@
 name: Deploy site
 
 on:
-  push:
-    branches:
-      - main
-      - master
-    paths:
-      - "index.html"
-      - "assets/**"
-      - ".nojekyll"
-      - "robots.txt"
-      - ".github/workflows/deploy.yml"
+  # Auto-deploy temporarily disabled while editing locally.
+  # Uncomment the `push` block below when ready to re-enable automatic deployment.
+  # push:
+  #   branches:
+  #     - main
+  #     - master
+  #   paths:
+  #     - "index.html"
+  #     - "assets/**"
+  #     - ".nojekyll"
+  #     - "robots.txt"
+  #     - ".github/workflows/deploy.yml"
   workflow_dispatch:
 
 permissions:
